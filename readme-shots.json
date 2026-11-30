@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/tables.svg",
+      "command": ["xlsx-tables", "examples/tables.xlsx"],
+      "expect_exit": 0,
+      "cols": 110,
+      "title": "xlsx-tables examples/tables.xlsx"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["xlsx-tables", "examples/clean.xlsx"],
+      "expect_exit": 0,
+      "cols": 80,
+      "title": "xlsx-tables examples/clean.xlsx"
+    }
+  ]
+}
