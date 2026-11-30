@@ -1,0 +1,2 @@
+1 table(s)
+  Orders OrderLines A1:C5: 3 column(s): SKU, Qty, Amount (totals=1)
